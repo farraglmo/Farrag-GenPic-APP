@@ -1,0 +1,5 @@
+{
+  "name": "OSCAR AI",
+  "description": "An AI-powered photo editing app to generate professional product photos. Upload a product image, select styling options like aspect ratio, lighting, and perspective, optionally add a style reference image, and generate a new, enhanced product shot using the Nano Banana (gemini-2.5-flash-image-preview) model.",
+  "requestFramePermissions": []
+}
